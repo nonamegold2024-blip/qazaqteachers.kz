@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-sLPvdpSW.js";import{t}from"./registry-BvDS9C9-.js";import{LabHome as n}from"./FizikaLab-DWOTA9SA.js";var r=e();function i(e){return(0,r.jsx)(n,{set:t,...e})}export{i as default};
