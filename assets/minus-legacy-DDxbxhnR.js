@@ -1,0 +1,1 @@
+System.register(["./createLucideIcon-legacy-DQFZMyhP.js"],function(e,t){var c;return{setters:[function(e){c=e.t}],execute:function(){e("t",c("minus",[["path",{d:"M5 12h14",key:"1ays0h"}]]))}}});

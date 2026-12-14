@@ -1,0 +1,1 @@
+System.register(["./createLucideIcon-legacy-DQFZMyhP.js"],function(e,t){var c;return{setters:[function(e){c=e.t}],execute:function(){e("t",c("chevron-left",[["path",{d:"m15 18-6-6 6-6",key:"1wnfg3"}]]))}}});
