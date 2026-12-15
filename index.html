@@ -35,10 +35,14 @@
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- NOT render-blocking (2026-12-15): a slow fonts.googleapis.com (iPhone Private Relay,
+         mobile data) kept the whole page WHITE until it arrived. Now the page paints at once
+         with system fonts and swaps to Inter/Nunito when they land. -->
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@800;900&display=swap"
-      rel="stylesheet"
+      rel="stylesheet" media="print" onload="this.media='all'"
     />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:wght@800;900&display=swap" rel="stylesheet" /></noscript>
     <title>Qazaq Teachers AI — мұғалімдерге арналған AI платформа</title>
     <link rel="preload" as="image" href="/brand/q-mark-v1.webp" />
     <!-- Brand loader. Lives here (not in index.css) so the very first paint, before
@@ -76,7 +80,7 @@
         .qt-boot__arc { animation-duration: 2.4s; }
       }
     </style>
-    <script type="module" crossorigin src="/assets/index-DgdOlP0v.js"></script>
+    <script type="module" crossorigin src="/assets/index-BuvOW7EO.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/classPrivateFieldGet2-CB7J8LIR.js">
     <link rel="modulepreload" crossorigin href="/assets/chunk-CMxvf4Kt.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-Bb6DECmz.js">
@@ -119,9 +123,9 @@
         <div class="qt-boot__word">Qazaq <b>Teachers AI</b></div>
         <div class="qt-boot__dots"><i></i><i></i><i></i></div>
       </div>
-    </div>
+    </div>
     <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
     <script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-cxoZmC9H.js"></script>
-    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-BO8crLqI.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-Dy5fIFw9.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   </body>
 </html>
