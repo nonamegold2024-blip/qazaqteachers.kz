@@ -25,6 +25,12 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Qazaq Teachers" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      // iPhone/iPad: no auto-zoom when a small input gets focus (pinch-zoom still works on iOS)
+      if (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+        document.querySelector('meta[name="viewport"]').setAttribute("content", "width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover");
+      }
+    </script>
     <meta name="theme-color" content="#0e1b26" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -80,7 +86,7 @@
         .qt-boot__arc { animation-duration: 2.4s; }
       }
     </style>
-    <script type="module" crossorigin src="/assets/index-BeALSOJR.js"></script>
+    <script type="module" crossorigin src="/assets/index-DeDwHGbE.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/classPrivateFieldGet2-CB7J8LIR.js">
     <link rel="modulepreload" crossorigin href="/assets/chunk-CMxvf4Kt.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-Bb6DECmz.js">
@@ -96,7 +102,7 @@
     <link rel="modulepreload" crossorigin href="/assets/react-BkFRe3Af.js">
     <link rel="modulepreload" crossorigin href="/assets/use-persisted-state-Dw9CAqyc.js">
     <link rel="modulepreload" crossorigin href="/assets/store-CFtiIicp.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-DGpr13Ji.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-CTGLcZxb.css">
     <script type="module">import'data:text/javascript,if(!import.meta.resolve)throw Error("import.meta.resolve not supported")';import.meta.url;import("_").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>
     <script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
   </head>
@@ -126,6 +132,6 @@
     </div>
     <script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
     <script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-1xvABsHi.js"></script>
-    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-DIrAtohI.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+    <script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-C7ZLmj6y.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
   </body>
 </html>

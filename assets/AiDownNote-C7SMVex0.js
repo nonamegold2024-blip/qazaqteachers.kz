@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-sLPvdpSW.js";import{at as t,ot as n,tn as r}from"./index-DeDwHGbE.js";var i=e();function a({className:e=``}){let a=r(),o=n();return o?(0,i.jsx)(`p`,{role:`status`,className:`text-center text-xs font-semibold leading-snug text-rose-600 dark:text-rose-400 ${e}`,children:t(a,o)}):null}export{a as t};
