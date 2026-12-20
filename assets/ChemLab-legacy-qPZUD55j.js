@@ -1,0 +1,1 @@
+System.register(["./jsx-runtime-legacy--q19JXeY.js","./registry-legacy-C3IIBBM1.js","./FizikaLab-legacy-ByKXXmr8.js"],function(t,e){var n,s,i,r;return t("default",function(t){return(0,r.jsx)(i,{set:s,...t})}),{setters:[function(t){n=t.t},function(t){s=t.t},function(t){i=t.LabHome}],execute:function(){r=n()}}});
