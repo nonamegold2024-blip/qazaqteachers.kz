@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Qazaq Teachers AI",
   "short_name": "Qazaq Teachers",
-  "description": "Қазақстан ұстаздарына арналған AI экожүйе: ҚМЖ, БЖБ-ТЖБ, Adilet AI, Qaz Quiz, сабақ кестесі.",
+  "description": "Ұлттық құндылықтар мен мемлекеттік саясат басымдықтарын білімге AI және геймификация арқылы кіріктіретін цифрлық платформа: ҚМЖ, БЖБ-ТЖБ, Qaz Games, Qaz Quiz.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
