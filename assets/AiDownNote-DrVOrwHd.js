@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-sLPvdpSW.js";import{gn as t,vt as n,yt as r}from"./index-DSPXQ_fb.js";var i=e();function a({className:e=``}){let a=t(),o=r();return o?(0,i.jsx)(`p`,{role:`status`,className:`text-center text-xs font-semibold leading-snug text-rose-600 dark:text-rose-400 ${e}`,children:n(a,o)}):null}export{a as t};
