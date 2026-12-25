@@ -1,0 +1,1 @@
+System.register(["./client-legacy-2tMhE4jD.js"],function(e,t){var n,i;return e({n:function(e){const t=e.topic,c=Promise.race([n.removeChannel(e),new Promise(e=>setTimeout(e,3e3))]);i.set(t,c),c.finally(()=>{i.get(t)===c&&i.delete(t)})},t:async function(e){await i.get(`realtime:${e}`)}}),{setters:[function(e){n=e.r}],execute:function(){i=new Map}}});
