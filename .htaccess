@@ -5,6 +5,8 @@
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
+  # /admin is a page: never let a folder of the same name answer (403)
+  RewriteRule ^admin/?$ /index.html [L]
   # A missing build file (an old chunk after a deploy) must be a real 404 —
   # never the HTML page: the browser can't run it and the section went white.
   RewriteRule ^assets/ - [L]
