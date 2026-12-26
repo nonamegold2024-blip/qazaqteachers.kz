@@ -1,0 +1,1 @@
+import{v as e}from"./teams-B5v08439.js";import{t}from"./Gltf-6CSjGcrn.js";var n=e=>`/qq/c3d/${e}.glb?v=3`,r=`/qq/c3d/podium.glb?v=2`,i=`/qq/c3d/medals.glb?v=2`,a=`/qq/c3d/cup.glb?v=2`;function o(o){for(let e of[r,i,a])t.preload(e);for(let r of o){let i=e(r);i.model&&t.preload(n(i.id))}}export{a as CUP_GLB,i as MEDALS_GLB,r as PODIUM_GLB,n as charUrl,o as preloadPodium};
