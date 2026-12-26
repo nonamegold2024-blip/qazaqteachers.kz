@@ -1,0 +1,1 @@
+var e=e=>`/app/library/practice/${e}`,t=e=>e.id===`modo`?`ББЖМ (МОДО)`:e.id===`mma`?`ММА`:e.short;function n(t){let n=new URLSearchParams({f:t.format,a:t.area,g:String(t.grade),l:t.lang,m:t.mode,back:e(t.format)});return t.board&&n.set(`b`,`1`),`/run/exam?${n}`}export{e as n,n as r,t};

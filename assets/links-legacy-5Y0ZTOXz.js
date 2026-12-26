@@ -1,0 +1,1 @@
+System.register([],function(r,a){var e;return r("r",function(r){const a=new URLSearchParams({f:r.format,a:r.area,g:String(r.grade),l:r.lang,m:r.mode,back:e(r.format)});return r.board&&a.set("b","1"),`/run/exam?${a}`}),{setters:[],execute:function(){r("n",e=r=>`/app/library/practice/${r}`),r("t",r=>"modo"===r.id?"ББЖМ (МОДО)":"mma"===r.id?"ММА":r.short)}}});
