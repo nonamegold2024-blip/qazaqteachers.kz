@@ -1,0 +1,1 @@
+import{t as e}from"./Gltf-DvAo4jmo.js";import{t}from"./medal-CX6SSnrS.js";function n(){e.preload(t)}export{n as preloadPodium};
