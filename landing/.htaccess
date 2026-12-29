@@ -1,0 +1,21 @@
+# Models and light files of the landing page: every changed file gets a new name (-v2, -v3 …),
+# so browsers may keep them for a year; packed on the way (about a third smaller, nothing lost).
+<IfModule mod_headers.c>
+  <FilesMatch "\.(glb|hdr|woff2|mp3|webp)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_mime.c>
+  AddType model/gltf-binary .glb
+  AddType image/vnd.radiance .hdr
+</IfModule>
+<IfModule mod_filter.c>
+  <IfModule mod_brotli.c>
+    AddOutputFilterByType BROTLI_COMPRESS model/gltf-binary image/vnd.radiance
+  </IfModule>
+  <IfModule !mod_brotli.c>
+    <IfModule mod_deflate.c>
+      AddOutputFilterByType DEFLATE model/gltf-binary image/vnd.radiance
+    </IfModule>
+  </IfModule>
+</IfModule>
