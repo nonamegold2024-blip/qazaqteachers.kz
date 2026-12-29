@@ -99,17 +99,17 @@ li.cur .t b{color:var(--on)}
   "use strict";
   var URL_ = "https://dperujzetxjqrjqiywiy.supabase.co", KEY = "sb_publishable_jAczVi4olb4EeoQxwWK3Kw_OaFJIfBN";
   var T = {
-    kk: { title: "Сабақ кестесі", mine: "Кесте", changes: "Өзгерістер", cls: "Сыныптар", tch: "Мұғалімдер", chooseC: "Сыныпты таңдаңыз", chooseA: "Сынып не мұғалім таңдаңыз",
+    kk: { title: "Сабақ кестесі", mine: "Кесте", changes: "Өзгерістер", chooseC: "Сыныпты таңдаңыз",
       d: ["Жс", "Дс", "Сс", "Ср", "Бс", "Жм", "Сн"], D: ["Жексенбі", "Дүйсенбі", "Сейсенбі", "Сәрсенбі", "Бейсенбі", "Жұма", "Сенбі"],
       m: ["қаңтар", "ақпан", "наурыз", "сәуір", "мамыр", "маусым", "шілде", "тамыз", "қыркүйек", "қазан", "қараша", "желтоқсан"],
-      today: "бүгін", free: "Бос", none: "Сабақ жоқ", hol: "Мереке", vac: "Каникул", noch: "Өзгеріс жоқ", sub: "Ауыстыру", off: "Сабақ болмайды", open: "Мұғалім анықталып жатыр",
-      moved: "{n}-сабақтан ауысты", forWho: "{n} орнына", taken: "Орнына {n}", upd: "Жаңартылды {t}", offline: "Интернет жоқ, сақталған кесте", loading: "Жүктелуде…",
+      today: "бүгін", free: "Бос", none: "Сабақ жоқ", hol: "Мереке", vac: "Каникул", noch: "Өзгеріс жоқ", short: "Қысқартылған күн", sub: "Ауыстыру", off: "Сабақ болмайды", open: "Мұғалім анықталып жатыр",
+      moved: "{n}-сабақтан ауысты", upd: "Жаңартылды {t}", offline: "Интернет жоқ, сақталған кесте", loading: "Жүктелуде…",
       bad: "Сілтеме жұмыс істемейді", badHint: "Мектептен жаңа сілтеме сұраңыз.", net: "Интернетке қосылмады", netHint: "Байланысты тексеріңіз, бет өзі жаңарады." },
-    ru: { title: "Расписание уроков", mine: "Расписание", changes: "Изменения", cls: "Классы", tch: "Учителя", chooseC: "Выберите класс", chooseA: "Выберите класс или учителя",
+    ru: { title: "Расписание уроков", mine: "Расписание", changes: "Изменения", chooseC: "Выберите класс",
       d: ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"], D: ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"],
       m: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"],
-      today: "сегодня", free: "Свободно", none: "Уроков нет", hol: "Праздник", vac: "Каникулы", noch: "Изменений нет", sub: "Замена", off: "Урока не будет", open: "Учитель уточняется",
-      moved: "перенесён с {n}-го урока", forWho: "вместо: {n}", taken: "заменяет {n}", upd: "Обновлено {t}", offline: "Нет интернета, сохранённое расписание", loading: "Загрузка…",
+      today: "сегодня", free: "Свободно", none: "Уроков нет", hol: "Праздник", vac: "Каникулы", noch: "Изменений нет", short: "Сокращённый день", sub: "Замена", off: "Урока не будет", open: "Учитель уточняется",
+      moved: "перенесён с {n}-го урока", upd: "Обновлено {t}", offline: "Нет интернета, сохранённое расписание", loading: "Загрузка…",
       bad: "Ссылка не работает", badHint: "Попросите в школе новую ссылку.", net: "Нет подключения", netHint: "Проверьте интернет, страница обновится сама." }
   };
   var app = document.getElementById("app");
@@ -130,9 +130,10 @@ li.cur .t b{color:var(--on)}
   function workday(s) { while (dow(s) === 0 || dow(s) === 6) s = add(s, 1); return s; }
   function long(s) { return date(s).getDate() + " " + T[lang].m[date(s).getMonth()]; }
 
-  // ---- lessons of a date: {c, p, s, t, r, st, was, from}
+  // ---- lessons of a date: {c, p, s, r, st, from}
   function shiftOf(c) { for (var i = 0; i < data.week.cls.length; i++) if (data.week.cls[i][0] === c) return data.week.cls[i][1]; return 1; }
-  function timeOf(c, p) { var b = data.week.bell[shiftOf(c)] || []; return b[p - 1] || ""; }
+  /** A shortened day rings by its own times. */
+  function timeOf(c, p, s) { var d = data.days[s], b = (d && d.bell && d.bell[shiftOf(c)]) || data.week.bell[shiftOf(c)] || []; return b[p - 1] || ""; }
   function kind(s) {
     var w = data.week;
     if (dow(s) === 0 || dow(s) === 6) return "none";
@@ -150,14 +151,13 @@ li.cur .t b{color:var(--on)}
     if (cache[s]) return cache[s];
     var d = data.days[s], w = data.week, out;
     if (kind(s)) out = [];
-    else if (d) out = d.les.map(function (l) { return { c: l[0], p: l[1], s: l[2], t: l[3], r: l[4], st: l[5], was: l[6], from: l[7] }; });
+    else if (d) out = d.les.map(function (l) { return { c: l[0], p: l[1], s: l[2], r: l[4], st: l[5], from: l[7] }; });
     else out = w.les.filter(function (l) { return l[1] === dow(s) && (!l[6] || l[6].indexOf(s) >= 0) && !resting(s, w.cls[l[0]][0]); })
-      .map(function (l) { return { c: w.cls[l[0]][0], p: l[2], s: w.sub[l[3]], t: l[4] < 0 ? "" : w.tch[l[4]], r: l[5], st: 0, was: "", from: l[2] }; });
+      .map(function (l) { return { c: w.cls[l[0]][0], p: l[2], s: w.sub[l[3]], r: l[5], st: 0, from: l[2] }; });
     out.sort(function (a, b) { return a.p - b.p; });
     return (cache[s] = out);
   }
   function changed(l) { return l.st !== 0 || l.p !== l.from; }
-  function short(n) { var w = (n || "").split(" "); return w[0] + w.slice(1, 3).map(function (x) { return " " + x.charAt(0) + "."; }).join(""); }
 
   // ---- drawing (text only through textContent)
   function el(tag, cls, kids) {
@@ -167,20 +167,15 @@ li.cur .t b{color:var(--on)}
     return e;
   }
   function btn(cls, kids, fn, on) { var b = el("button", cls, kids); b.type = "button"; b.onclick = fn; if (on != null) b.setAttribute("aria-pressed", String(!!on)); return b; }
-  function isT() { return who.slice(0, 2) === "t:"; }
   function name() { return who.slice(2); }
 
-  function lessonBox(l, mode) {
-    var bits = [];
-    var gone = mode === "t" && l.t !== name() && l.was === name(); // my lesson, somebody else gives it
-    if (mode !== "t") { if (l.t) bits.push(el("div", "w", short(l.t))); } else bits.push(el("div", "w", l.c));
+  function lessonBox(l) {
     var m = [];
+    if (l.st === 1) m.push(t("sub"));
     if (l.st === 2) m.push(t("off"));
     if (l.st === 3) m.push(t("open"));
-    if (l.st === 1) m.push(gone ? t("taken", { n: short(l.t) }) : l.was && mode !== "g" ? t("sub") + ", " + t("forWho", { n: short(l.was) }) : t("sub"));
     if (l.p !== l.from && l.st !== 2) m.push(t("moved", { n: l.from }));
-    if (m.length) bits.push(el("div", "m", m.join(" · ")));
-    return el("div", "l" + (l.st === 2 || gone ? " x" : ""), [el("div", "", [el("div", "s", l.s)].concat(bits)), l.r && l.st !== 2 && !gone ? el("span", "r", l.r) : null]);
+    return el("div", "l" + (l.st === 2 ? " x" : ""), [el("div", "", [el("div", "s", l.s), m.length ? el("div", "m", m.join(" · ")) : null]), l.r && l.st !== 2 ? el("span", "r", l.r) : null]);
   }
   function row(num, time, kids, cls) {
     var tt = time.split("-");
@@ -192,26 +187,23 @@ li.cur .t b{color:var(--on)}
     return a[0].length === 5 && a[0] <= h && h < (a[1] || "");
   }
   function dayBox(s, head) {
-    var mode = isT() ? "t" : "c";
-    var list = lessons(s).filter(function (l) { return mode === "t" ? l.t === name() || l.was === name() : l.c === name(); });
+    var list = lessons(s).filter(function (l) { return l.c === name(); });
     var kids = [];
     if (head) kids.push(el("h2", "", T[lang].D[dow(s)] + ", " + long(s) + (s === todayIso() ? " · " + t("today") : "")));
     var d = data.days[s];
+    if (d && d.short) kids.push(el("div", "note", t("short")));
     if (d && d.note) kids.push(el("div", "note", d.note));
-    var k = kind(s) || (mode === "c" && resting(s, name()) ? "vac" : "");
+    var k = kind(s) || (resting(s, name()) ? "vac" : "");
     if (!list.length) kids.push(el("div", "empty", t(k || "none")));
     else {
       var ol = el("ol"), rows = {};
-      list.forEach(function (l) { var key = (mode === "t" ? shiftOf(l.c) : 1) * 100 + l.p; (rows[key] = rows[key] || []).push(l); });
-      var keys = Object.keys(rows).map(Number).sort(function (a, b) { return a - b; });
-      keys.forEach(function (key, i) {
-        var g = rows[key], p = key % 100, prev = i ? keys[i - 1] : key - (mode === "t" ? 1 : p);
+      list.forEach(function (l) { (rows[l.p] = rows[l.p] || []).push(l); });
+      Object.keys(rows).map(Number).sort(function (a, b) { return a - b; }).forEach(function (p, i, all) {
         // Gaps are shown: a free lesson is news too.
-        for (var q = prev + 1; q < key && Math.floor(q / 100) === Math.floor(key / 100) && Math.floor(prev / 100) === Math.floor(key / 100); q++)
-          if (q % 100) ol.appendChild(row(q % 100, timeOf(g[0].c, q % 100), el("div", "c free", t("free"))));
-        var time = timeOf(g[0].c, p);
-        var cls = [g.every(function (l) { return l.st === 2 || (mode === "t" && l.t !== name()); }) ? "no" : g.some(changed) ? "ch" : "", nowIn(s, time) ? "cur" : ""].join(" ").trim();
-        ol.appendChild(row(p, time, el("div", "c", g.map(function (l) { return lessonBox(l, mode); })), cls));
+        for (var q = i ? all[i - 1] + 1 : p; q < p; q++) ol.appendChild(row(q, timeOf(name(), q, s), el("div", "c free", t("free"))));
+        var g = rows[p], time = timeOf(name(), p, s);
+        var cls = [g.every(function (l) { return l.st === 2; }) ? "no" : g.some(changed) ? "ch" : "", nowIn(s, time) ? "cur" : ""].join(" ").trim();
+        ol.appendChild(row(p, time, el("div", "c", g.map(lessonBox)), cls));
       });
       kids.push(ol);
     }
@@ -220,24 +212,20 @@ li.cur .t b{color:var(--on)}
   function changesBox(s) {
     var list = lessons(s).filter(changed).sort(function (a, b) { return shiftOf(a.c) - shiftOf(b.c) || a.p - b.p || (parseInt(a.c, 10) - parseInt(b.c, 10)) || (a.c < b.c ? -1 : 1); });
     var kids = [el("h2", "", T[lang].D[dow(s)] + ", " + long(s))], d = data.days[s];
+    if (d && d.short) kids.push(el("div", "note", t("short")));
     if (d && d.note) kids.push(el("div", "note", d.note));
     if (!list.length) kids.push(el("div", "empty", t(kind(s) || "noch")));
     else kids.push(el("ol", "", list.map(function (l) {
-      var b = lessonBox(l, "c"); b.insertBefore(el("div", "cl", l.c), b.firstChild);
-      return row(l.p, timeOf(l.c, l.p), el("div", "c", b), l.st === 2 ? "no" : "ch");
+      var b = lessonBox(l); b.insertBefore(el("div", "cl", l.c), b.firstChild);
+      return row(l.p, timeOf(l.c, l.p, s), el("div", "c", b), l.st === 2 ? "no" : "ch");
     })));
     return el("section", "day list", kids);
   }
   function picker() {
-    var s = el("select"), staff = data.role === "staff";
-    s.setAttribute("aria-label", t(staff ? "chooseA" : "chooseC"));
-    var o0 = el("option", "", t(staff ? "chooseA" : "chooseC")); o0.value = ""; o0.disabled = true; s.appendChild(o0);
-    function group(label, pre, names) {
-      var g = staff ? el("optgroup") : s; if (staff) { g.label = label; s.appendChild(g); }
-      names.forEach(function (n) { var o = el("option", "", n); o.value = pre + n; g.appendChild(o); });
-    }
-    if (staff) group(t("tch"), "t:", data.week.tch.slice().sort(function (a, b) { return a.localeCompare(b, "kk"); }));
-    group(t("cls"), "c:", data.week.cls.map(function (c) { return c[0]; }));
+    var s = el("select");
+    s.setAttribute("aria-label", t("chooseC"));
+    var o0 = el("option", "", t("chooseC")); o0.value = ""; o0.disabled = true; s.appendChild(o0);
+    data.week.cls.forEach(function (c) { var o = el("option", "", c[0]); o.value = "c:" + c[0]; s.appendChild(o); });
     s.value = who; if (!who) o0.selected = true;
     s.onchange = function () { who = s.value; mem.set("live:who:" + code, who); draw(); };
     return el("div", "sel", s);
@@ -267,7 +255,7 @@ li.cur .t b{color:var(--on)}
     ]);
     app.appendChild(bar);
     if (part === "changes") app.appendChild(changesBox(day));
-    else if (!who) app.appendChild(el("div", "empty", t(data.role === "staff" ? "chooseA" : "chooseC")));
+    else if (!who) app.appendChild(el("div", "empty", t("chooseC")));
     else if (wide) app.appendChild(el("div", "week", ds.map(function (s) { return dayBox(s, true); })));
     else app.appendChild(dayBox(day, true));
   }
@@ -277,7 +265,8 @@ li.cur .t b{color:var(--on)}
   function bestDay() {
     var s = workday(todayIso()), ends = [];
     if (s === todayIso()) {
-      Object.keys(data.week.bell).forEach(function (k) { data.week.bell[k].forEach(function (x) { if (x) ends.push(x.split("-")[1] || ""); }); });
+      var own = data.days[s] && data.days[s].bell, bell = own || data.week.bell;
+      Object.keys(bell).forEach(function (k) { bell[k].forEach(function (x) { if (x) ends.push(x.split("-")[1] || ""); }); });
       var n = new Date(), last = ends.sort().pop();
       if (last && p2(n.getHours()) + ":" + p2(n.getMinutes()) > last) s = workday(add(s, 1));
     }
@@ -299,13 +288,13 @@ li.cur .t b{color:var(--on)}
         at = Date.now();
         if (!r.ok) { data = null; state = "bad"; mem.set("live:data:" + code, null); return draw(); }
         state = "ok";
-        if (!r.same) { data = { role: r.role, rev: r.rev, week: r.week, days: r.days || {} }; cache = {}; mem.set("live:data:" + code, JSON.stringify({ at: at, data: data })); }
+        if (!r.same) { data = { rev: r.rev, week: r.week, days: r.days || {} }; cache = {}; mem.set("live:data:" + code, JSON.stringify({ at: at, data: data })); }
         fix(); draw();
       })
       .catch(function () { busy = false; state = "net"; if (data) fix(); draw(); });
   }
   function fix() {
-    var ok = data.week.cls.some(function (c) { return "c:" + c[0] === who; }) || (data.role === "staff" && data.week.tch.some(function (n) { return "t:" + n === who; }));
+    var ok = data.week.cls.some(function (c) { return "c:" + c[0] === who; });
     if (!ok) who = "";
     if (!day || Date.now() - touched > 10 * 60000) day = bestDay(); // the hall's TV turns to the new day by itself
   }
