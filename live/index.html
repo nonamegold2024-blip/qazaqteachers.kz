@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://dperujzetxjqrjqiywiy.supabase.co; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#f4f7f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.png">
+<title>Сабақ кестесі</title>
+<!-- Лайв кесте: the timetable a school shows by link. One small page without the
+     platform's code: it opens fast on any phone and on the hall's TV. The secret
+     code stands after «#», so it never reaches server logs. It can only read. -->
+<style>
+:root{--bg:#f4f7f4;--card:#fff;--soft:#eef3ef;--ink:#18241d;--mute:#5d6a62;--line:#dde5df;--rule:#c9d4cc;--green:#1e7d3a;--on:#fff;--tint:#e8f2eb;--gold:#8a6200;--goldbg:#fbf4e0;--red:#c0271d;--redbg:#fdf0ee}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1613;--card:#17211c;--soft:#1f2b25;--ink:#ecf3ee;--mute:#9fb0a6;--line:#2a3a32;--rule:#364840;--green:#3aa95a;--on:#07140c;--tint:#1c3325;--gold:#e5be5c;--goldbg:#2e2917;--red:#f58078;--redbg:#371d1b}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font:15px/1.4 Inter,"Segoe UI",Roboto,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.wrap{max-width:560px;margin:0 auto;padding:16px 14px 28px}
+header{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}
+header div{flex:1;min-width:0}
+h1{font-size:18px;line-height:1.3;font-weight:700;margin:0}
+.st{display:flex;align-items:center;gap:6px;color:var(--mute);font-size:13px;margin-top:3px}
+.st i{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+.st.off i{background:var(--gold)}
+.lang{border:1px solid var(--line);background:var(--card);border-radius:10px;height:44px;min-width:44px;font-size:13px;font-weight:600}
+.pick{display:flex;gap:8px;margin-bottom:10px}
+.sel{position:relative;flex:1;min-width:0}
+.sel:after{content:"";position:absolute;right:16px;top:17px;width:7px;height:7px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
+select{appearance:none;-webkit-appearance:none;width:100%;height:46px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 36px 0 14px;font-size:16px;font-weight:600;text-overflow:ellipsis}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:3px;margin-bottom:10px}
+.seg button{height:38px;border:0;border-radius:9px;background:none;color:var(--mute);font-size:14px;font-weight:500;padding:0 12px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--green);font-weight:600;box-shadow:0 1px 3px rgba(16,40,24,.16)}
+.seg b{font-weight:600}
+.days{display:grid;grid-template-columns:40px repeat(5,1fr) 40px;gap:5px;margin-bottom:12px}
+.days button{position:relative;height:54px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0;font-size:12px;color:var(--mute);line-height:1.25}
+.days button b{display:block;font-size:16px;font-weight:600;color:var(--ink)}
+.days .arr{border-color:transparent;background:none;font-size:30px;line-height:1;color:var(--mute)}
+.days .now b{color:var(--green)}
+.days [aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--on)}
+.days [aria-pressed=true] b{color:var(--on)}
+.days u{position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:#d79b12}
+.note{background:var(--goldbg);color:var(--gold);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-weight:500;overflow-wrap:anywhere}
+.day h2{font-size:14px;font-weight:600;margin:0 0 8px;color:var(--mute)}
+ol{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+li{display:flex;border-top:1px solid var(--line)}
+li:first-child{border-top:0}
+.t{width:66px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--soft);border-right:1px solid var(--line);padding:9px 0;font-size:11.5px;color:var(--mute);line-height:1.35;font-variant-numeric:tabular-nums}
+.t b{font-size:17px;font-weight:600;color:var(--ink)}
+.c{flex:1;min-width:0;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:60px}
+.c.free{color:var(--mute)}
+.l{display:flex;gap:10px;align-items:flex-start}
+.l>div{flex:1;min-width:0}
+.s{font-weight:600;line-height:1.3;overflow-wrap:break-word}
+.w{font-size:13px;color:var(--mute);margin-top:1px}
+.r{flex:none;background:var(--tint);color:var(--green);border-radius:8px;padding:2px 8px;font-weight:600;font-size:14px}
+.m{font-size:13px;font-weight:600;color:var(--gold);margin-top:1px}
+.x .s{color:var(--mute);text-decoration:line-through}
+.x .m{color:var(--red)}
+li.ch .c{background:var(--goldbg)}
+li.no .c{background:var(--redbg)}
+li.cur .t{background:var(--green);border-color:var(--green);color:var(--on)}
+li.cur .t b{color:var(--on)}
+.cl{font-weight:700;min-width:3.1em;white-space:nowrap;flex:none!important}
+.empty{text-align:center;color:var(--mute);padding:44px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.big{padding:90px 20px;text-align:center}
+.big b{display:block;font-size:18px;margin-bottom:6px}
+.big span{color:var(--mute)}
+@media(prefers-color-scheme:dark){.seg button[aria-pressed=true]{background:#2f4238;color:#7fd99a}}
+@media(min-width:900px){
+ .wrap{max-width:1500px;padding:22px 28px}
+ h1{font-size:22px}
+ .bar{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+ .bar>*{margin:0!important}
+ .pick{width:320px}
+ .days{width:400px;margin-left:auto!important}
+ .days button{height:46px}
+ .seg button{padding:0 18px}
+ .week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:start}
+ .week .t{width:56px}.week .c{padding:9px 11px}
+ .week .today h2{color:var(--green)}
+ .list{max-width:860px;margin:0 auto}
+ .list li{font-size:17px}
+}
+@media(min-width:1800px){body{font-size:18px}.list{max-width:1150px}.list li{font-size:22px}.list .w,.list .m{font-size:18px}.t{font-size:14px}.t b{font-size:22px}}
+@media print{.bar,.lang,.st{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+(function () {
+  "use strict";
+  var URL_ = "https://dperujzetxjqrjqiywiy.supabase.co", KEY = "sb_publishable_jAczVi4olb4EeoQxwWK3Kw_OaFJIfBN";
+  var T = {
+    kk: { title: "Сабақ кестесі", mine: "Кесте", changes: "Өзгерістер", cls: "Сыныптар", tch: "Мұғалімдер", chooseC: "Сыныпты таңдаңыз", chooseA: "Сынып не мұғалім таңдаңыз",
+      d: ["Жс", "Дс", "Сс", "Ср", "Бс", "Жм", "Сн"], D: ["Жексенбі", "Дүйсенбі", "Сейсенбі", "Сәрсенбі", "Бейсенбі", "Жұма", "Сенбі"],
+      m: ["қаңтар", "ақпан", "наурыз", "сәуір", "мамыр", "маусым", "шілде", "тамыз", "қыркүйек", "қазан", "қараша", "желтоқсан"],
+      today: "бүгін", free: "Бос", none: "Сабақ жоқ", hol: "Мереке", vac: "Каникул", noch: "Өзгеріс жоқ", sub: "Ауыстыру", off: "Сабақ болмайды", open: "Мұғалім анықталып жатыр",
+      moved: "{n}-сабақтан ауысты", forWho: "{n} орнына", taken: "Орнына {n}", upd: "Жаңартылды {t}", offline: "Интернет жоқ, сақталған кесте", loading: "Жүктелуде…",
+      bad: "Сілтеме жұмыс істемейді", badHint: "Мектептен жаңа сілтеме сұраңыз.", net: "Интернетке қосылмады", netHint: "Байланысты тексеріңіз, бет өзі жаңарады." },
+    ru: { title: "Расписание уроков", mine: "Расписание", changes: "Изменения", cls: "Классы", tch: "Учителя", chooseC: "Выберите класс", chooseA: "Выберите класс или учителя",
+      d: ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"], D: ["Воскресенье", "Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота"],
+      m: ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"],
+      today: "сегодня", free: "Свободно", none: "Уроков нет", hol: "Праздник", vac: "Каникулы", noch: "Изменений нет", sub: "Замена", off: "Урока не будет", open: "Учитель уточняется",
+      moved: "перенесён с {n}-го урока", forWho: "вместо: {n}", taken: "заменяет {n}", upd: "Обновлено {t}", offline: "Нет интернета, сохранённое расписание", loading: "Загрузка…",
+      bad: "Ссылка не работает", badHint: "Попросите в школе новую ссылку.", net: "Нет подключения", netHint: "Проверьте интернет, страница обновится сама." }
+  };
+  var app = document.getElementById("app");
+  var code = "", data = null, state = "load", at = 0;
+  var who = "", part = "mine", day = "";
+  var mem = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { /* private mode */ } } };
+  var lang = mem.get("live:lang") || (/^ru/.test(navigator.language || "") ? "ru" : "kk");
+  function t(k, v) { var s = T[lang][k]; if (v) for (var n in v) s = s.replace("{" + n + "}", v[n]); return s; }
+
+  // ---- dates
+  function p2(n) { return (n < 10 ? "0" : "") + n; }
+  function iso(d) { return d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate()); }
+  function date(s) { var a = s.split("-"); return new Date(+a[0], a[1] - 1, +a[2]); }
+  function add(s, n) { var d = date(s); d.setDate(d.getDate() + n); return iso(d); }
+  function dow(s) { return date(s).getDay(); }
+  function monday(s) { return add(s, -((dow(s) + 6) % 7)); }
+  function todayIso() { return iso(new Date()); }
+  function workday(s) { while (dow(s) === 0 || dow(s) === 6) s = add(s, 1); return s; }
+  function long(s) { return date(s).getDate() + " " + T[lang].m[date(s).getMonth()]; }
+
+  // ---- lessons of a date: {c, p, s, t, r, st, was, from}
+  function shiftOf(c) { for (var i = 0; i < data.week.cls.length; i++) if (data.week.cls[i][0] === c) return data.week.cls[i][1]; return 1; }
+  function timeOf(c, p) { var b = data.week.bell[shiftOf(c)] || []; return b[p - 1] || ""; }
+  function kind(s) {
+    var w = data.week;
+    if (dow(s) === 0 || dow(s) === 6) return "none";
+    if (w.hol.indexOf(s) >= 0) return "hol";
+    if (w.q.length && !w.q.some(function (q) { return q[0] <= s && s <= q[1]; })) return "vac";
+    return "";
+  }
+  /** Grade 1 has a break of its own in February. */
+  function resting(s, cls) {
+    var g = data.week.g1;
+    return !!g && g[0] <= s && s <= g[1] && g[2].some(function (i) { return data.week.cls[i][0] === cls; });
+  }
+  var cache = {};
+  function lessons(s) {
+    if (cache[s]) return cache[s];
+    var d = data.days[s], w = data.week, out;
+    if (kind(s)) out = [];
+    else if (d) out = d.les.map(function (l) { return { c: l[0], p: l[1], s: l[2], t: l[3], r: l[4], st: l[5], was: l[6], from: l[7] }; });
+    else out = w.les.filter(function (l) { return l[1] === dow(s) && (!l[6] || l[6].indexOf(s) >= 0) && !resting(s, w.cls[l[0]][0]); })
+      .map(function (l) { return { c: w.cls[l[0]][0], p: l[2], s: w.sub[l[3]], t: l[4] < 0 ? "" : w.tch[l[4]], r: l[5], st: 0, was: "", from: l[2] }; });
+    out.sort(function (a, b) { return a.p - b.p; });
+    return (cache[s] = out);
+  }
+  function changed(l) { return l.st !== 0 || l.p !== l.from; }
+  function short(n) { var w = (n || "").split(" "); return w[0] + w.slice(1, 3).map(function (x) { return " " + x.charAt(0) + "."; }).join(""); }
+
+  // ---- drawing (text only through textContent)
+  function el(tag, cls, kids) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    (Array.isArray(kids) ? kids : kids == null ? [] : [kids]).forEach(function (k) { if (k != null && k !== false) e.appendChild(typeof k === "object" ? k : document.createTextNode(k)); });
+    return e;
+  }
+  function btn(cls, kids, fn, on) { var b = el("button", cls, kids); b.type = "button"; b.onclick = fn; if (on != null) b.setAttribute("aria-pressed", String(!!on)); return b; }
+  function isT() { return who.slice(0, 2) === "t:"; }
+  function name() { return who.slice(2); }
+
+  function lessonBox(l, mode) {
+    var bits = [];
+    var gone = mode === "t" && l.t !== name() && l.was === name(); // my lesson, somebody else gives it
+    if (mode !== "t") { if (l.t) bits.push(el("div", "w", short(l.t))); } else bits.push(el("div", "w", l.c));
+    var m = [];
+    if (l.st === 2) m.push(t("off"));
+    if (l.st === 3) m.push(t("open"));
+    if (l.st === 1) m.push(gone ? t("taken", { n: short(l.t) }) : l.was && mode !== "g" ? t("sub") + ", " + t("forWho", { n: short(l.was) }) : t("sub"));
+    if (l.p !== l.from && l.st !== 2) m.push(t("moved", { n: l.from }));
+    if (m.length) bits.push(el("div", "m", m.join(" · ")));
+    return el("div", "l" + (l.st === 2 || gone ? " x" : ""), [el("div", "", [el("div", "s", l.s)].concat(bits)), l.r && l.st !== 2 && !gone ? el("span", "r", l.r) : null]);
+  }
+  function row(num, time, kids, cls) {
+    var tt = time.split("-");
+    return el("li", cls, [el("div", "t", [el("b", "", String(num))].concat(tt[0] ? [el("span", "", tt[0]), el("span", "", tt[1] || "")] : [])), kids]);
+  }
+  function nowIn(s, time) {
+    if (s !== todayIso() || !time) return false;
+    var n = new Date(), h = p2(n.getHours()) + ":" + p2(n.getMinutes()), a = time.split("-");
+    return a[0].length === 5 && a[0] <= h && h < (a[1] || "");
+  }
+  function dayBox(s, head) {
+    var mode = isT() ? "t" : "c";
+    var list = lessons(s).filter(function (l) { return mode === "t" ? l.t === name() || l.was === name() : l.c === name(); });
+    var kids = [];
+    if (head) kids.push(el("h2", "", T[lang].D[dow(s)] + ", " + long(s) + (s === todayIso() ? " · " + t("today") : "")));
+    var d = data.days[s];
+    if (d && d.note) kids.push(el("div", "note", d.note));
+    var k = kind(s) || (mode === "c" && resting(s, name()) ? "vac" : "");
+    if (!list.length) kids.push(el("div", "empty", t(k || "none")));
+    else {
+      var ol = el("ol"), rows = {};
+      list.forEach(function (l) { var key = (mode === "t" ? shiftOf(l.c) : 1) * 100 + l.p; (rows[key] = rows[key] || []).push(l); });
+      var keys = Object.keys(rows).map(Number).sort(function (a, b) { return a - b; });
+      keys.forEach(function (key, i) {
+        var g = rows[key], p = key % 100, prev = i ? keys[i - 1] : key - (mode === "t" ? 1 : p);
+        // Gaps are shown: a free lesson is news too.
+        for (var q = prev + 1; q < key && Math.floor(q / 100) === Math.floor(key / 100) && Math.floor(prev / 100) === Math.floor(key / 100); q++)
+          if (q % 100) ol.appendChild(row(q % 100, timeOf(g[0].c, q % 100), el("div", "c free", t("free"))));
+        var time = timeOf(g[0].c, p);
+        var cls = [g.every(function (l) { return l.st === 2 || (mode === "t" && l.t !== name()); }) ? "no" : g.some(changed) ? "ch" : "", nowIn(s, time) ? "cur" : ""].join(" ").trim();
+        ol.appendChild(row(p, time, el("div", "c", g.map(function (l) { return lessonBox(l, mode); })), cls));
+      });
+      kids.push(ol);
+    }
+    return el("section", "day" + (s === todayIso() ? " today" : ""), kids);
+  }
+  function changesBox(s) {
+    var list = lessons(s).filter(changed).sort(function (a, b) { return shiftOf(a.c) - shiftOf(b.c) || a.p - b.p || (parseInt(a.c, 10) - parseInt(b.c, 10)) || (a.c < b.c ? -1 : 1); });
+    var kids = [el("h2", "", T[lang].D[dow(s)] + ", " + long(s))], d = data.days[s];
+    if (d && d.note) kids.push(el("div", "note", d.note));
+    if (!list.length) kids.push(el("div", "empty", t(kind(s) || "noch")));
+    else kids.push(el("ol", "", list.map(function (l) {
+      var b = lessonBox(l, "c"); b.insertBefore(el("div", "cl", l.c), b.firstChild);
+      return row(l.p, timeOf(l.c, l.p), el("div", "c", b), l.st === 2 ? "no" : "ch");
+    })));
+    return el("section", "day list", kids);
+  }
+  function picker() {
+    var s = el("select"), staff = data.role === "staff";
+    s.setAttribute("aria-label", t(staff ? "chooseA" : "chooseC"));
+    var o0 = el("option", "", t(staff ? "chooseA" : "chooseC")); o0.value = ""; o0.disabled = true; s.appendChild(o0);
+    function group(label, pre, names) {
+      var g = staff ? el("optgroup") : s; if (staff) { g.label = label; s.appendChild(g); }
+      names.forEach(function (n) { var o = el("option", "", n); o.value = pre + n; g.appendChild(o); });
+    }
+    if (staff) group(t("tch"), "t:", data.week.tch.slice().sort(function (a, b) { return a.localeCompare(b, "kk"); }));
+    group(t("cls"), "c:", data.week.cls.map(function (c) { return c[0]; }));
+    s.value = who; if (!who) o0.selected = true;
+    s.onchange = function () { who = s.value; mem.set("live:who:" + code, who); draw(); };
+    return el("div", "sel", s);
+  }
+  function draw() {
+    document.documentElement.lang = lang; document.title = t("title");
+    app.textContent = "";
+    var lg = btn("lang", lang === "kk" ? "РУ" : "ҚАЗ", function () { lang = lang === "kk" ? "ru" : "kk"; mem.set("live:lang", lang); draw(); });
+    lg.setAttribute("aria-label", lang === "kk" ? "Русский" : "Қазақша");
+    if (!data) {
+      var msg = state === "bad" ? ["bad", "badHint"] : state === "net" ? ["net", "netHint"] : null;
+      app.appendChild(el("header", "", [el("div"), lg]));
+      app.appendChild(el("div", "big", msg ? [el("b", "", t(msg[0])), el("span", "", t(msg[1]))] : t("loading")));
+      return;
+    }
+    var wide = window.innerWidth >= 900, tm = new Date(at);
+    app.appendChild(el("header", "", [el("div", "", [el("h1", "", data.week.school || t("title")),
+      el("div", "st" + (state === "net" ? " off" : ""), [el("i"), state === "net" ? t("offline") : t("upd", { t: p2(tm.getHours()) + ":" + p2(tm.getMinutes()) })])]), lg]));
+    var mon = monday(day), ds = [0, 1, 2, 3, 4].map(function (i) { return add(mon, i); });
+    var n = lessons(day).filter(changed).length;
+    var bar = el("div", "bar", [
+      el("div", "pick", picker()),
+      el("div", "seg", [btn("", t("mine"), function () { part = "mine"; draw(); }, part === "mine"), btn("", [t("changes"), n ? el("b", "", " · " + n) : null], function () { part = "changes"; draw(); }, part === "changes")]),
+      el("div", "days", [btn("arr", "‹", function () { go(add(mon, -7)); })].concat(ds.map(function (s) {
+        return btn(s === todayIso() ? "now" : "", [T[lang].d[dow(s)], el("b", "", String(date(s).getDate())), data.days[s] && lessons(s).some(changed) ? el("u") : null], function () { go(s); }, s === day);
+      }), [btn("arr", "›", function () { go(add(mon, 7)); })]))
+    ]);
+    app.appendChild(bar);
+    if (part === "changes") app.appendChild(changesBox(day));
+    else if (!who) app.appendChild(el("div", "empty", t(data.role === "staff" ? "chooseA" : "chooseC")));
+    else if (wide) app.appendChild(el("div", "week", ds.map(function (s) { return dayBox(s, true); })));
+    else app.appendChild(dayBox(day, true));
+  }
+  var touched = 0;
+  function go(s) { touched = Date.now(); day = s; draw(); }
+  /** Today until the last bell, then the next school day. */
+  function bestDay() {
+    var s = workday(todayIso()), ends = [];
+    if (s === todayIso()) {
+      Object.keys(data.week.bell).forEach(function (k) { data.week.bell[k].forEach(function (x) { if (x) ends.push(x.split("-")[1] || ""); }); });
+      var n = new Date(), last = ends.sort().pop();
+      if (last && p2(n.getHours()) + ":" + p2(n.getMinutes()) > last) s = workday(add(s, 1));
+    }
+    for (var i = 0; i < 120 && kind(s); i++) s = workday(add(s, 1));
+    return i < 120 ? s : workday(todayIso());
+  }
+
+  // ---- server: reads only
+  var busy = false;
+  function load() {
+    if (busy || !code) return;
+    busy = true;
+    var mine = code;
+    fetch(URL_ + "/rest/v1/rpc/schedule_live_get", { method: "POST", headers: { "Content-Type": "application/json", apikey: KEY, Authorization: "Bearer " + KEY }, body: JSON.stringify({ p_code: mine, p_rev: data ? data.rev : null }) })
+      .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then(function (r) {
+        busy = false;
+        if (mine !== code) return load();
+        at = Date.now();
+        if (!r.ok) { data = null; state = "bad"; mem.set("live:data:" + code, null); return draw(); }
+        state = "ok";
+        if (!r.same) { data = { role: r.role, rev: r.rev, week: r.week, days: r.days || {} }; cache = {}; mem.set("live:data:" + code, JSON.stringify({ at: at, data: data })); }
+        fix(); draw();
+      })
+      .catch(function () { busy = false; state = "net"; if (data) fix(); draw(); });
+  }
+  function fix() {
+    var ok = data.week.cls.some(function (c) { return "c:" + c[0] === who; }) || (data.role === "staff" && data.week.tch.some(function (n) { return "t:" + n === who; }));
+    if (!ok) who = "";
+    if (!day || Date.now() - touched > 10 * 60000) day = bestDay(); // the hall's TV turns to the new day by itself
+  }
+  function start() {
+    code = (location.hash || "").replace(/^#/, "").toLowerCase();
+    data = null; cache = {}; day = ""; state = "load";
+    if (!/^[a-z0-9]{12}$/.test(code)) { code = ""; state = "bad"; return draw(); }
+    who = mem.get("live:who:" + code) || "";
+    try { var c = JSON.parse(mem.get("live:data:" + code) || "null"); if (c && c.data && c.data.week) { data = c.data; at = c.at; fix(); } } catch (e) { data = null; }
+    draw(); load();
+  }
+  window.addEventListener("hashchange", start);
+  window.addEventListener("online", load);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) load(); });
+  // Only a page somebody looks at asks the server; phones do not all ask at once.
+  (function tick() { setTimeout(function () { if (!document.hidden) load(); tick(); }, 150000 + Math.random() * 60000); })();
+  var w0 = window.innerWidth >= 900;
+  window.addEventListener("resize", function () { var w = window.innerWidth >= 900; if (w !== w0) { w0 = w; draw(); } });
+  start();
+})();
+</script>
+</body>
+</html>
