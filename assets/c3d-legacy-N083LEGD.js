@@ -1,0 +1,1 @@
+System.register(["./Gltf-legacy-C0ju6mtn.js","./medal-legacy-Bnuqy2KI.js"],function(e,t){var n,c;return e("preloadPodium",function(){n.preload(c)}),{setters:[function(e){n=e.t},function(e){c=e.t}],execute:function(){}}});
