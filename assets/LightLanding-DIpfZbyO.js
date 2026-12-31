@@ -1,0 +1,203 @@
+import{o as e}from"./chunk-CMxvf4Kt.js";import{t}from"./react-CiG4YQQ8.js";import{t as n}from"./jsx-runtime-sLPvdpSW.js";import{Zt as r,_t as i,xt as a}from"./index-DzPx4RWn.js";var o=e(t(),1),s=`<div class="ag">
+<header><div class="w"><a href="#top" aria-label="Qazaq Teachers AI"><img src="/brand/logo-white-v3.svg" width="187" height="48" alt="Qazaq Teachers AI"></a><nav aria-label="Бөлімдер" data-lru="Разделы" data-len="Sections"><a href="#mum" data-ru="Возможности" data-en="Features">Мүмкіндіктер</a><a href="#oiyn" data-ru="Игры" data-en="Games">Ойындар</a><a href="#avt" data-ru="Авторы" data-en="Authors">Авторлар</a><a href="/login" data-ru="Войти" data-en="Sign in">Кіру</a></nav><select id="lang" aria-label="Тіл / Язык / Language"><option value="kk">ҚАЗ</option><option value="ru">РУС</option><option value="en">ENG</option></select><a class="in" href="/login" data-ru="Войти" data-en="Sign in">Кіру</a><a class="b" href="/login" data-ru="Начать бесплатно" data-en="Start free">Тегін бастау</a></div></header>
+<main id="top">
+<section class="sc hero"><div class="stage"><picture><source media="(max-width:900px)" srcset="/landing/gold/l-quiz-m-v1.webp"><img class="bg0" src="/landing/gold/l-quiz-v1.webp" width="1280" height="751" alt="" fetchpriority="high"></picture><i class="sh"></i><picture><source media="(max-width:900px)" srcset="/landing/gold/k-wave-m-v1.webp"><img class="kk" src="/landing/gold/k-wave-v1.webp" width="640" height="1046" alt="Платформа амбассадоры киік сахнада қол бұлғап тұр"></picture></div><div class="w"><div class="t"><h1 data-ru="Образование на основе ценностей&#10;через ИИ и игру" data-en="Values-based education&#10;through AI and play">Құндылыққа негізделген білім
+AI мен ойын арқылы</h1><p class="d" data-ru="Планируйте урок, играйте, оценивайте. Всё на одной платформе." data-en="Plan, play and mark. All on one platform.">Сабақты жоспарлаңыз, ойнатыңыз, бағалаңыз. Бәрі бір платформада.</p><div class="r"><a class="b" href="/login" data-ru="Начать бесплатно" data-en="Start free">Тегін бастау</a><a class="b o d" href="#mum" data-ru="Как это работает" data-en="How it works">Қалай жұмыс істейді</a></div></div></div></section>
+<ul class="w nums"><li><b>452</b><span data-ru="учителя" data-en="teachers">мұғалім</span></li><li><b>12</b><span data-ru="игр" data-en="games">ойын</span></li><li><b>128</b><span data-ru="3D-моделей" data-en="3D tools">3D құрал</span></li><li><b>3</b><span data-ru="языка" data-en="languages">тіл</span></li></ul>
+<section class="sc f" id="mum"><img class="bg" src="/landing/gold/l-book-v1.webp" width="1280" height="751" loading="lazy" alt=""><div class="w"><div class="t"><h2 data-ru="Открыли учебник, и урок готов" data-en="Open the textbook, the lesson is ready">Оқулықты ашасыз, сабақ дайын</h2><p class="d" data-ru="КСП по приказу №130 пишется за несколько минут." data-en="A lesson plan that follows Order No. 130, in minutes.">№130 бұйрыққа сай ҚМЖ бірнеше минутта жазылады.</p><p class="m" data-ru="КСП, презентация, СОР, СОЧ" data-en="Lesson plan, slides, unit and term tests">ҚМЖ, презентация, БЖБ, ТЖБ</p><ul class="li d"><li data-ru="КСП, правится в Word" data-en="Lesson plan, editable in Word">ҚМЖ, Word-та өңделеді</li><li data-ru="Презентация" data-en="Slides">Презентация</li><li data-ru="Рабочий лист" data-en="Worksheet">Жұмыс парағы</li><li data-ru="СОР и СОЧ" data-en="Unit and term tests">БЖБ және ТЖБ</li></ul></div></div></section>
+<section class="sc f l"><img class="bg" src="/landing/gold/l-heart-v1.webp" width="1280" height="751" loading="lazy" alt=""><div class="w"><div class="t"><h2 data-ru="Покажите, и они запомнят" data-en="Show it and they remember">Көрсетсеңіз, есте қалады</h2><p class="m" data-ru="128 опытов и 3D-моделей" data-en="128 experiments and 3D models">128 тәжірибе мен 3D модель</p><p class="d" data-ru="В AI-лаборатории 128 опытов и моделей, их можно вращать рукой." data-en="The AI lab has 128 experiments and models you turn by hand.">AI зертханада 128 тәжірибе мен модельді қолмен айналдырып көрсетесіз.</p><ul class="li d"><li data-ru="Законы физики и опыты по химии" data-en="Laws of physics and chemistry experiments">Физика заңдары мен химия тәжірибелері</li><li data-ru="Анатомия и биология" data-en="Anatomy and biology">Анатомия мен биология</li><li data-ru="Карты по географии и истории" data-en="Geography and history maps">География, тарих карталары</li></ul></div></div></section>
+<section class="g" id="oiyn"><div class="w gh"><h2 data-ru="Двенадцать игр для всего класса" data-en="Twelve games for the whole class">Он екі ойын бүкіл сыныпқа</h2></div><div class="belt" aria-label="Ойындар" data-lru="Игры" data-len="Games"><ul class="tr"></ul></div>
+<div class="w ph2"><h3 data-ru="Место для будущих партнёров и спонсоров" data-en="A place for future partners and sponsors">Болашақ серіктестер мен демеушілер орны</h3><a href="/contact" data-ru="Стать партнёром" data-en="Become a partner">Серіктес болу</a></div><div class="belt back" aria-label="Серіктестер мен демеушілерге арналған орын" data-lru="Место для партнёров и спонсоров" data-len="A place for partners and sponsors"><ul class="tr"></ul></div></section>
+<section class="sc f l desk"><picture><source media="(max-width:900px)" srcset="/landing/gold/scan-m-v1.webp"><img class="bg" src="/landing/gold/scan-v1.webp" width="1800" height="1080" loading="lazy" alt="Үстелде жауап парағы, қасындағы телефонда тексеру нәтижесі: 9/10"></picture><div class="w"><div class="t"><h2 data-ru="Бумажную работу проверит телефон" data-en="Your phone marks the paper">Қағаз жұмысты телефон тексереді</h2><p class="m" data-ru="СОР, СОЧ и тест" data-en="Unit tests, term tests and quizzes">БЖБ, ТЖБ және тест</p><p class="d" data-ru="Сфотографируйте лист, балл появится сразу." data-en="Take a photo of the sheet, the score appears at once.">Парақты суретке түсіріңіз, балл бірден шығады.</p><ul class="li d"><li data-ru="СОР, СОЧ и тест" data-en="Unit tests, term tests and quizzes">БЖБ, ТЖБ және тест</li><li data-ru="Видно, в каком вопросе ошибка" data-en="You see which answer is wrong">Қай сұрақ қате екені көрінеді</li><li data-ru="Ученик видит результат по шифру" data-en="Pupils see their result by code">Оқушы нәтижесін шифрмен көреді</li></ul></div></div></section>
+<section class="au" id="avt"><div class="w"><h2 data-ru="Это сделали учителя" data-en="Made by teachers">Мұны мұғалімдер жасады</h2><ul><li><div class="p"><img class="ne" src="/landing/gold/a-baqytzhan-neon-v1.webp" width="940" height="954" loading="lazy" alt=""><img src="/landing/gold/a-baqytzhan-v1.webp" width="820" height="834" loading="lazy" alt="Суханберді Бақытжан"></div><h3 data-ru="Суханберди Бакытжан Сайдуллаулы" data-en="Bakytzhan Sukhanberdi">Суханберді Бақытжан Сайдуллаұлы</h3><p data-ru="Учитель географии, педагог-эксперт" data-en="Geography teacher, teacher-expert">География пәнінің мұғалімі, педагог-сарапшы</p><small class="d" data-ru="Акмолинская область, Аккольский район, общеобразовательная школа села Азат" data-en="Azat village secondary school, Akkol district, Akmola region">Ақмола облысы, Ақкөл ауданы, Азат ауылының жалпы орта білім беретін мектебі</small></li><li><div class="p"><img class="ne" src="/landing/gold/a-nurqanat-neon-v1.webp" width="940" height="954" loading="lazy" alt=""><img src="/landing/gold/a-nurqanat-v1.webp" width="820" height="834" loading="lazy" alt="Ақболат Нұрқанат"></div><h3 data-ru="Акболат Нурканат Серикулы" data-en="Nurkanat Akbolat">Ақболат Нұрқанат Серікұлы</h3><p data-ru="Учитель географии, педагог-модератор, магистр" data-en="Geography teacher, teacher-moderator, MSc">География пәнінің мұғалімі, педагог-модератор, магистр</p><small class="d" data-ru="Акмолинская область, Целиноградский район, IT-школа села Караоткель" data-en="Karaotkel village IT school, Tselinograd district, Akmola region">Ақмола облысы, Целиноград ауданы, Қараөткел ауылының IT мектебі</small></li></ul></div></section>
+<section class="q"><h2 data-ru="Частые вопросы" data-en="Common questions">Жиі сұралады</h2><details><summary data-ru="Это бесплатно?" data-en="Is it free?">Тегін бе?</summary><p data-ru="Регистрация бесплатная, первые 3 дня открыто всё. Дальше подписка 1000 ₸ в месяц." data-en="Sign-up is free and everything is open for 3 days. After that, 1000 ₸ a month.">Тіркелу тегін, алғашқы 3 күн бәрі ашық. Одан кейін жазылым айына 1000 ₸.</p></details><details><summary data-ru="Подходит для русских классов?" data-en="Does it work for Russian classes?">Орыс сыныптарына жарай ма?</summary><p data-ru="Да. Материалы создаются на казахском и русском языках." data-en="Yes. Materials are made in Kazakh and Russian.">Иә. Материалдар қазақ және орыс тілдерінде жасалады.</p></details><details><summary data-ru="Работает на доске?" data-en="Does it work on the board?">Тақтада жұмыс істей ме?</summary><p data-ru="Да. Сканируете QR-код на доске телефоном и входите без пароля." data-en="Yes. Scan the QR code on the board with your phone, no password to type.">Иә. Тақтадағы QR кодты телефонмен сканерлеп кіресіз, құпиясөз термейсіз.</p></details></section>
+<section class="sc end"><picture><source media="(max-width:900px)" srcset="/landing/gold/l-class-m-v1.webp"><img class="bg" src="/landing/gold/l-class-v1.webp" width="1920" height="814" loading="lazy" alt=""></picture><div class="w"><div class="t"><h2 data-ru="Начните завтрашний урок сегодня" data-en="Start tomorrow&#39;s lesson today">Ертеңгі сабақты бүгін бастаңыз</h2><a class="b" href="/login" data-ru="Начать бесплатно" data-en="Start free">Тегін бастау</a></div></div><picture><source media="(max-width:900px)" srcset="/landing/gold/k-invite-m-v1.webp"><img class="kj" src="/landing/gold/k-invite-v1.webp" width="998" height="1148" loading="lazy" alt="Киік қолымен шақырып тұр"></picture></section>
+</main>
+<footer><div class="w"><img src="/brand/logo-white-v3.svg" width="156" height="40" loading="lazy" alt="Qazaq Teachers AI"><a href="/r" data-ru="Результат ученика" data-en="Pupil results">Оқушы нәтижесі</a><a href="/web" data-ru="Доска по QR" data-en="Board by QR">Тақтаға QR</a><a href="/privacy" data-ru="Конфиденциальность" data-en="Privacy">Құпиялылық</a><a href="/terms" data-ru="Условия" data-en="Terms">Шарттар</a><a href="/contact" data-ru="Контакты" data-en="Contact">Байланыс</a><span>© 2026</span></div></footer>
+</div>
+`,c=`/* The guests' landing «Алтын сағат» (2026-12-31). Every rule stays inside .ag: the same page is also shown inside the app.
+   Phones: one picture, one title, one short line a section (.m); lists (.d) are for wide screens. No blur, no shadows filters. */
+@font-face{font-family:Lora;src:url("/landing/gold/lora-v1.woff2") format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Onest;src:url("/landing/gold/onest-v1.woff2") format("woff2");font-weight:100 900;font-display:swap}
+.ag{--n:#04211a;--n2:#0a3327;--y:#e9b94f;--i:#fbf3e0;--m:#c2d0c5}
+.ag *{box-sizing:border-box;min-width:0}
+.ag{margin:0;background:var(--n);color:var(--i);font:450 18px/1.5 Onest,system-ui,sans-serif;}
+.ag img{max-width:100%;display:block}
+.ag a{color:inherit}
+.ag h1,.ag h2,.ag h3,.ag p,.ag ul{margin:0;padding:0}
+.ag ul{list-style:none}
+.ag h1,.ag h2,.ag h3{font-family:Lora,Georgia,serif;font-weight:650;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.ag h2{font-size:clamp(34px,4.8vw,68px)}
+.ag h3{font-size:clamp(23px,2vw,29px)}
+.ag .w{width:min(1320px,100% - 80px);margin-inline:auto}
+.ag .b{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:99px;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap;background:var(--y);color:#221703;transition:background .15s}
+.ag .b:hover{background:#f6cd70}
+.ag .b.o{background:none;color:var(--i);box-shadow:inset 0 0 0 1.5px #fbf3e08c}
+.ag .b.o:hover{box-shadow:inset 0 0 0 2px var(--y)}
+.ag :focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.ag header{position:absolute;inset:0 0 auto;z-index:5}
+.ag header .w{display:flex;align-items:center;gap:30px;height:92px}
+.ag header img{height:48px;width:auto}
+.ag nav{margin-left:auto;display:flex;gap:30px;font-weight:600;font-size:16px}
+.ag nav a{text-decoration:none;padding:12px 0}
+.ag nav a:hover{color:var(--y)}
+.ag header .b{min-height:46px;padding:0 24px;font-size:16px}
+.ag .sc{position:relative;overflow:hidden;display:flex;align-items:center;isolation:isolate}
+.ag .sc>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.ag .hero{height:min(900px,100vh);min-height:600px}
+.ag .hero .stage{position:absolute;z-index:-2;left:0;top:50%;width:max(126vw,calc(100vh*1.72));aspect-ratio:1280/751;transform:translateY(-52%)}
+.ag .hero picture{display:contents}
+.ag .hero .bg0{width:100%;height:100%}
+.ag .hero .kk{position:absolute;left:50%;bottom:25%;height:52%;width:auto;max-width:none;transform:translateX(-50%)}
+.ag .hero .sh{position:absolute;left:50%;bottom:23%;width:19%;height:5%;transform:translateX(-50%);background:radial-gradient(closest-side,#120800cc,#12080000)}
+.ag .hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04211af2,#04211ac4 32%,#04211a00 58%),linear-gradient(0deg,#04211a,#04211a00 26%),linear-gradient(180deg,#04211ab8,#04211a00 20%)}
+.ag .hero .t{max-width:min(620px,44vw);padding-top:50px}
+.ag h1{font-size:clamp(38px,4.5vw,68px)}
+.ag .hero p{margin:22px 0 34px;font-size:clamp(18px,1.4vw,21px);max-width:27em;color:#e6ead9}
+.ag .r{display:flex;gap:12px;flex-wrap:wrap}
+.ag .nums{display:flex;justify-content:space-between;gap:24px;padding:26px 0 30px;border-block:1px solid #e9b94f59;font-size:17px;color:var(--m)}
+.ag .nums b{font:650 32px/1 Lora,serif;color:var(--y);margin-right:10px;vertical-align:-2px}
+.ag .f{min-height:min(860px,96vh);padding:90px 0}
+.ag .f:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04211a00 28%,#04211ad9 62%,#04211af5),linear-gradient(180deg,#04211a,#04211a00 24% 76%,#04211a)}
+.ag .f.l:before{background:linear-gradient(270deg,#04211a00 28%,#04211ad9 62%,#04211af5),linear-gradient(180deg,#04211a,#04211a00 24% 76%,#04211a)}
+.ag .f.l>img.bg{width:128%;max-width:none;object-position:50% 40%}
+.ag .f .w{display:flex;justify-content:flex-end}
+.ag .f.l .w{justify-content:flex-start}
+.ag .f .t{width:min(540px,100%)}
+.ag .f p{margin-top:18px;font-size:20px;color:#e3e8da}
+.ag .li{margin-top:26px;font-weight:600}
+.ag .li li{padding:13px 0;border-top:1px solid #e9b94f66}
+.ag .li li:last-child{border-bottom:1px solid #e9b94f66}
+.ag .g{padding:clamp(26px,4.4vh,56px) 0 clamp(26px,4.4vh,56px)}
+.ag .g h2{font-size:clamp(31px,min(6.4vh,6.4vw),62px)}
+.ag .belt{overflow:hidden;margin-top:clamp(12px,2.2vh,26px)}
+.ag .tr{display:flex;width:max-content;animation:ag-belt 72s linear infinite;animation-play-state:paused}
+.ag .belt.go .tr{animation-play-state:running}
+.ag .back .tr{animation-direction:reverse;animation-duration:64s}
+@media(hover:hover){.ag .belt:hover .tr{animation-play-state:paused}
+}
+@keyframes ag-belt{to{transform:translate3d(-50%,0,0)}}
+.ag .belt li{--h:clamp(168px,33.5vh,370px);flex:none;height:var(--h);width:calc(var(--h)*1.36);margin-right:16px;position:relative;border-radius:22px;overflow:hidden;background:var(--n2)}
+.ag .belt img{width:100%;height:100%;object-fit:cover}
+.ag .belt li:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#04211a00,#04211af2)}
+.ag .belt h3{position:absolute;z-index:1;left:22px;right:18px;bottom:43px;font-size:clamp(21px,3.2vh,29px)}
+.ag .belt span{position:absolute;z-index:1;left:22px;right:18px;bottom:17px;font-size:15px;line-height:1.4;color:#d5ddd0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag .ph2{display:flex;align-items:center;justify-content:space-between;gap:4px 30px;flex-wrap:wrap;margin-top:clamp(12px,2.4vh,28px)}
+.ag .ph2 h3{font-size:clamp(21px,3.4vh,32px)}
+.ag .ph2 a{color:var(--y);font-weight:650;text-underline-offset:6px;text-decoration-thickness:1.5px;padding:8px 0}
+.ag .back li{background:radial-gradient(70% 80% at 50% 38%,#1d6b4c,#0a3327 75%)}
+.ag .back li:before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;box-shadow:inset 0 0 0 1.5px #e9b94f80}
+.ag .back li:after{inset:55% 0 0}
+.ag .back img{position:absolute;left:50%;top:9%;width:auto;height:54%;transform:translateX(-50%);object-fit:contain}
+.ag .gh{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.ag .desk picture{display:contents}
+.ag .f.l.desk>picture>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;z-index:-2}
+.ag .f.desk:before{background:linear-gradient(90deg,#04211af7,#04211ad9 34%,#04211a00 62%),linear-gradient(180deg,#04211a,#04211a00 22% 78%,#04211a)}
+.ag .au{padding:clamp(70px,8vw,120px) 0;background:radial-gradient(60% 50% at 50% 62%,#1b5a41,#1b5a4100),var(--n)}
+.ag .au h2{text-align:center}
+.ag .au ul{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,80px);margin-top:20px}
+.ag .au li{text-align:center}
+.ag .au .p{position:relative;width:min(470px,100%);margin:auto;aspect-ratio:820/834;border-bottom:2px solid var(--y)}
+.ag .au .p img{position:absolute;left:0;top:0;width:100%;height:100%}
+.ag .au .p:before{content:"";position:absolute;left:50%;top:1%;width:96%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;border:2px solid var(--y);background:url("/landing/gold/oyu-green-v1.svg") 50%/94% no-repeat #0a3327}
+.ag .au .p .ne{left:-7.317%;top:-7.194%;width:114.634%;height:114.388%;max-width:none;clip-path:inset(0 0 calc(100%*60/954) 0)}
+@media(prefers-reduced-motion:no-preference){.ag.js .au .ne{clip-path:inset(0 100% 6.29% 0)}
+.ag.js .au.lit .ne{clip-path:inset(0 0 6.29% 0);transition:clip-path 1.6s .2s cubic-bezier(.4,0,.2,1)}
+.ag.js .au.lit li+li .ne{transition-delay:.6s}
+}
+.ag .au h3{margin:26px 0 8px;font-size:clamp(25px,2.4vw,34px)}
+.ag .au p{font-weight:600;color:var(--y)}
+.ag .au small{display:block;max-width:30em;margin:8px auto 0;font-size:16px;color:var(--m)}
+.ag .q{width:min(880px,100% - 80px);margin-inline:auto;padding:30px 0 clamp(70px,8vw,120px)}
+.ag .q h2{margin-bottom:26px}
+.ag details{border-top:1px solid #e9b94f66}
+.ag details:last-child{border-bottom:1px solid #e9b94f66}
+.ag summary{cursor:pointer;list-style:none;font:650 23px Lora,serif;padding:21px 44px 21px 0;position:relative}
+.ag summary::-webkit-details-marker{display:none}
+.ag summary:after{content:"+";position:absolute;right:6px;top:14px;font:400 32px Onest;color:var(--y)}
+.ag details[open] summary:after{content:"–"}
+.ag details p{padding:0 40px 24px 0;color:var(--m)}
+.ag .end{min-height:min(760px,92vh)}
+.ag .end:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#04211ae0,#04211a00 66%),linear-gradient(180deg,#04211a,#04211a00 26%,#04211a00 60%,#04211a)}
+.ag .end .t{max-width:560px}
+.ag .end .b{margin-top:32px}
+.ag .end .kj{position:absolute;right:12%;bottom:9%;height:66%;width:auto;max-width:none}
+.ag footer{padding:30px 0 40px;font-size:16px;color:var(--m)}
+.ag footer .w{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center}
+.ag footer img{height:40px;width:auto;margin-right:auto}
+.ag footer a{text-decoration:none;padding:10px 0}
+.ag footer a:hover{color:var(--y)}
+@media(prefers-reduced-motion:no-preference){.ag .hero .kk{animation:ag-in .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ag-in{from{transform:translate(-50%,28px)}}
+@supports(animation-timeline:view()){.ag .f>.bg{animation:ag-z linear both;animation-timeline:view()}
+@keyframes ag-z{from{transform:scale(1.14)}to{transform:scale(1)}}
+}
+}
+@media(max-width:900px){.ag nav{display:none}
+.ag .w,.ag .q{width:calc(100% - 40px)}
+.ag header .w{height:74px;gap:12px}
+.ag header img{height:38px}
+.ag header .b{margin-left:auto;min-height:44px;padding:0 20px}
+.ag .hero{height:auto;min-height:0;display:block;padding-top:clamp(350px,96vw,560px)}
+.ag .hero .stage{top:0;transform:none;width:190vw;left:-45vw;max-height:none}
+.ag .hero:before{background:linear-gradient(180deg,#04211ab8,#04211a00 90px,#04211a00 clamp(250px,66vw,420px),#04211a clamp(350px,98vw,570px))}
+.ag .hero .t{max-width:none;padding:0 0 38px}
+.ag .hero .r .b{flex:1 1 auto}
+.ag .hero .kk{height:60%;bottom:23%}
+.ag .hero .sh{bottom:20.8%}
+.ag .nums{display:grid;grid-template-columns:1fr 1fr}
+.ag .nums b{display:block;margin-bottom:5px}
+.ag .f,.ag .f.l{display:block;padding:0 0 40px;min-height:0}
+.ag .f>img.bg,.ag .f.l>img.bg{width:100%;position:relative;height:auto;aspect-ratio:1.15}
+.ag .f:before,.ag .f.l:before{inset:0 0 auto;height:calc(100vw/1.15);background:linear-gradient(180deg,#04211a,#04211a00 22% 66%,#04211a)}
+.ag .f .t{margin-top:-14px}
+.ag .au ul{grid-template-columns:1fr}
+.ag .au ul{gap:56px}
+.ag .end{display:block;min-height:680px;padding-top:80px}
+.ag .end:before{background:linear-gradient(180deg,#04211a,#04211ab3 36%,#04211a00 70%,#04211a)}
+.ag .end .kj{right:50%;transform:translateX(50%);height:360px;bottom:40px}
+.ag footer img{margin-right:60px}
+}
+@media(max-width:900px){.ag .f.l.desk>picture>img.bg{position:relative;height:auto;aspect-ratio:1.15;object-position:50% 50%}
+.ag .f.l.desk:before{background:linear-gradient(180deg,#04211a,#04211a00 22% 66%,#04211a)}
+.ag .belt li{--h:196px}
+.ag .belt h3{font-size:20px;white-space:nowrap}
+}
+.ag .au{overflow:hidden}
+@media(min-width:901px){.ag .hero{--H:clamp(600px,100vh,900px);--x:calc(50vw + min(660px,50vw - 40px) - 328px);--k:min(calc(var(--H)*.955 - 84px),54vw)}
+.ag .hero .kk{left:var(--x);bottom:calc(48% - var(--H)*.455);height:var(--k)}
+.ag .hero .sh{left:var(--x);bottom:calc(48% - var(--H)*.485);width:calc(var(--k)*.52);height:calc(var(--k)*.09)}
+.ag .hero:before{background:linear-gradient(90deg,#04211af2,#04211ac4 32%,#04211a00 58%),linear-gradient(0deg,#04211a,#04211a00 13%),linear-gradient(180deg,#04211ab8,#04211a00 20%)}
+}
+.ag .end picture{display:contents}
+.ag .end>picture>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 60%;z-index:-2}
+@media(min-width:901px){.ag .end{--E:clamp(560px,92vh,820px);min-height:var(--E)}
+.ag .end:before{background:linear-gradient(90deg,#04211ad9,#04211a80 38%,#04211a00 60%),linear-gradient(180deg,#04211a,#04211a00 22%)}
+.ag .end .kj{right:auto;left:calc(50% + min(150px,8vw));bottom:-1px;height:auto;width:min(calc(var(--E)*.76),44vw)}
+}
+@media(max-width:900px){.ag .end{min-height:0;padding:80px 0 0}
+.ag .end:before{background:linear-gradient(180deg,#04211a,#04211acc 34%,#04211a26 62%,#04211a26)}
+.ag .end .kj{position:static;display:block;transform:none;height:auto;width:min(94%,460px);margin:28px auto -1px}
+}
+
+.ag{font-synthesis:none;-webkit-font-smoothing:antialiased}.ag img{height:auto}.ag h1{white-space:pre-line}.ag .m{display:none}.ag .hero .t .r{margin-top:34px}.ag .hero p{margin-bottom:0}
+.ag select{height:44px;padding:0 8px;border:0;border-radius:12px;background:#04211a99;color:var(--i);font:650 15px Onest,system-ui,sans-serif;cursor:pointer}.ag option{background:#0a3327;color:#fbf3e0}
+.ag header .in{display:none}.ag nav a,.ag header .b{white-space:nowrap}
+.ag.calm .tr{animation:none}.ag.calm .belt{overflow-x:auto}.ag.calm .f>.bg,.ag.calm .hero .kk{animation:none}.ag.calm .au .ne{clip-path:inset(0 0 6.29% 0);transition:none}
+@media(min-width:901px) and (max-width:1100px){.ag nav{gap:18px}.ag header .w{gap:16px}}
+@media(max-width:900px){
+.ag .d,.ag .au small.d{display:none}.ag .m{display:block}
+.ag header .w{gap:8px;height:66px}.ag header img{height:34px}.ag header select{margin-left:auto;background:#04211ab3;font-size:14px;padding:0 4px}.ag header .b{display:none}.ag header .in{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:#04211ab3;box-shadow:inset 0 0 0 1.5px #fbf3e080;font-weight:700;font-size:15px;text-decoration:none}
+.ag .hero{padding-top:clamp(330px,92vw,560px)}.ag .hero .t{padding-bottom:26px}.ag h1{font-size:clamp(28px,8.4vw,44px)}.ag h2{font-size:clamp(25px,7.2vw,40px)}.ag .hero .t .r{margin-top:20px}.ag .hero .r .b{flex:1 1 100%}
+.ag .nums{display:flex;gap:8px;padding:16px 0;text-align:center}.ag .nums li{flex:1 1 auto;font-size:14px}.ag .nums b{display:block;margin:0 0 3px;font-size:25px}
+.ag .f,.ag .f.l{padding:0;margin-top:12px}.ag .f>img.bg,.ag .f.l>img.bg,.ag .f.l.desk>picture>img.bg{aspect-ratio:1.22}.ag .f:before,.ag .f.l:before,.ag .f.l.desk:before{height:auto;inset:0;background:linear-gradient(180deg,#04211a,#04211a00 16% 46%,#04211ae6 78%,#04211a)}
+.ag .f.l.desk>picture>img.bg{aspect-ratio:.98}.ag .f.l.desk:before{background:linear-gradient(180deg,#04211a,#04211a00 14% 60%,#04211ae6 82%,#04211a)}
+.ag .f .w{position:absolute;left:20px;right:20px;bottom:10px;width:auto;display:block}.ag .f .t{margin:0;width:auto}.ag .f p.m{margin-top:6px;font-size:16px;line-height:1.4}
+.ag .g{padding:30px 0 20px}.ag .g h2{font-size:clamp(25px,7.2vw,40px)}.ag .belt{margin-top:14px}.ag .belt li{--h:136px;margin-right:10px;border-radius:16px}.ag .belt h3{left:14px;right:10px;bottom:12px;font-size:16px;letter-spacing:-.02em}.ag .belt span{display:none}.ag .ph2{margin-top:20px}.ag .ph2 h3{font-size:19px}.ag .ph2 a{padding:6px 0;font-size:16px}
+.ag .au{padding:36px 0 30px}.ag .au ul{grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.ag .au h3{margin:12px 0 4px;font-size:17px;line-height:1.2}.ag .au p{font-size:14px;line-height:1.35}
+.ag .q{padding:10px 0 34px}.ag .q h2{margin-bottom:14px}.ag summary{font-size:18px;padding:14px 34px 14px 0}.ag summary:after{top:8px;font-size:27px}.ag details p{padding:0 20px 16px 0;font-size:16px}
+.ag .end{padding-top:34px}.ag .end .b{margin-top:18px}.ag .end .kj{width:min(74%,360px);margin-top:14px}
+.ag footer{padding:18px 0 24px;font-size:15px}.ag footer .w{gap:0 20px}.ag footer img{display:none}}
+@media(max-width:359px){.ag header img{width:34px;object-fit:cover;object-position:0 50%}}
+@media(max-width:900px) and (min-width:600px){.ag .f>img.bg,.ag .f.l>img.bg,.ag .f.l.desk>picture>img.bg{aspect-ratio:1.7}.ag .hero .r .b{flex:0 1 auto}}
+`;function l(e,t,n,r){var i=document,a=i.documentElement,o=i.createElement(`template`);o.innerHTML=t;var s=o.content.firstElementChild,c=function(e){return[].slice.call(s.querySelectorAll(e))},l=function(e){return matchMedia(e).matches},u=navigator.connection||{},d=a.classList.contains(`lite`)||l(`(prefers-reduced-motion: reduce)`)||!!u.saveData||(navigator.deviceMemory||8)<=2||l(`(pointer: coarse)`)&&Math.min(screen.width,screen.height)>=1e3;d&&s.classList.add(`calm`);var f=[[`target`,`Ұлттық ойындар`,`Национальные игры`,`National games`,`Топтық сегіз сайыс`,`Восемь командных состязаний`,`Eight team contests`],[`quiz`,`Qaz Quiz`,`Qaz Quiz`,`Qaz Quiz`,`Тірі викторина`,`Живая викторина`,`Live quiz`],[`globe`,`Карталар әлемі`,`Мир карт`,`World of maps`,`Қазақстан мен әлем картасы`,`Карта Казахстана и мира`,`Kazakhstan and the world`],[`chess`,`Ойшыл`,`Ойшыл`,`Oishyl`,`Шахмат, дойбы, тоғызқұмалақ`,`Шахматы, шашки, тогызкумалак`,`Chess, draughts, togyzqumalaq`],[`board`,`Мәрт`,`Мәрт`,`Mart`,`Жібек жолы үстел ойыны`,`Настольная игра о Шёлковом пути`,`Silk Road board game`],[`cubes`,`Сөзқала`,`Сөзқала`,`Sozqala`,`Қазақ тілінің сөздік қоры`,`Казахские слова`,`Kazakh words`],[`pin`,`QazaqTap`,`QazaqTap`,`QazaqTap`,`Жерді суреттен табу`,`Узнай место по фото`,`Find the place by photo`],[`rope`,`Math Battle`,`Math Battle`,`Math Battle`,`Екі ойыншы, бір экран`,`Два игрока, один экран`,`Two players, one screen`],[`heart`,`Qaz Anatomy`,`Qaz Anatomy`,`Qaz Anatomy`,`Адам денесі 3D`,`Тело человека в 3D`,`The human body in 3D`],[`box`,`Сандық`,`Сандық`,`Sandyq`,`60 деңгейлік жұмбақ`,`Головоломка, 60 уровней`,`A puzzle of 60 levels`],[`book`,`Минутқа оқу`,`Чтение на минуту`,`Minute reading`,`Оқу жылдамдығы, 1–4 сынып`,`Скорость чтения, 1–4 классы`,`Reading speed, grades 1–4`],[`flag`,`Flag Quest`,`Flag Quest`,`Flag Quest`,`Әлем тулары`,`Флаги мира`,`Flags of the world`]],p=[[`gold2`,`Сіздің логотипіңіз`,`Ваш логотип`,`Your logo`,`Осы жерде тұрады`,`Будет стоять здесь`,`Goes here`],[`kun`,`Серіктес орны`,`Место партнёра`,`Partner`,`Білім беру саласы`,`Сфера образования`,`Education`],[`tort`,`Демеуші орны`,`Место спонсора`,`Sponsor`,`Мұғалімдерге қолдау`,`Поддержка учителей`,`Support for teachers`],[`gold2`,`Технология серіктесі`,`IT-партнёр`,`Technology partner`,`IT компанияларға`,`Для IT-компаний`,`For IT companies`],[`kun`,`Ақпарат серіктесі`,`Медиапартнёр`,`Media partner`,`Басылымдар мен блогтарға`,`Для изданий и блогов`,`For media and blogs`],[`tort`,`Бас демеуші`,`Главный спонсор`,`Main sponsor`,`Бұл орын бос`,`Место свободно`,`This place is free`]],m=c(`.belt`),h=function(e){return e.replace(/"/g,`&quot;`)};[f,p].forEach(function(e,t){var n=e.map(function(e){var n=function(t,n){return`<`+t+` data-ru="`+h(e[n+1])+`" data-en="`+h(e[n+2])+`">`+e[n]+`</`+t+`>`};return`<li><img src="/landing/gold/`+(t?`oyu-`:`s-`)+e[0]+`-v1.`+(t?`svg" width="120" height="120`:`webp" width="640" height="375`)+`" loading="lazy" decoding="async" alt="">`+n(`h3`,1)+n(`span`,4)+`</li>`}).join(``);m[t].firstElementChild.innerHTML=n+(d?``:n.replace(/<li>/g,`<li aria-hidden="true">`))});var g=c(`[data-ru]`),_=c(`[data-lru]`),v=s.querySelector(`#lang`);g.forEach(function(e){e._t=[e.textContent,e.getAttribute(`data-ru`),e.getAttribute(`data-en`)]}),_.forEach(function(e){e._t=[e.getAttribute(`aria-label`),e.getAttribute(`data-lru`),e.getAttribute(`data-len`)]});function y(e){var t={kk:0,ru:1,en:2}[e];t===void 0&&(e=`kk`,t=0),s.lang=e,v.value=e,g.forEach(function(e){e.textContent=e._t[t]}),_.forEach(function(e){e.setAttribute(`aria-label`,e._t[t])})}v.onchange=function(){y(this.value),r(this.value)},s.addEventListener(`click`,function(e){var t=e.target.closest(`a[href^="#"]`);if(t){e.preventDefault(),e.stopImmediatePropagation();var n=s.querySelector(t.getAttribute(`href`));n&&n.scrollIntoView({behavior:d?`auto`:`smooth`})}}),e.appendChild(s),y(n);var b=[];if(!d&&`IntersectionObserver`in window){s.classList.add(`js`);var x=new IntersectionObserver(function(e){e.forEach(function(e){e.target.classList.toggle(`go`,e.isIntersecting)})},{rootMargin:`80px`});m.forEach(function(e){x.observe(e)}),b.push(x);var S=s.querySelector(`.au`),C=new IntersectionObserver(function(e){e[0].isIntersecting&&(S.classList.add(`lit`),C.disconnect())},{threshold:.3});C.observe(S),b.push(C)}return s.landingOff=function(){b.forEach(function(e){e.disconnect()})},s}var u=n();function d(){let e=(0,o.useRef)(null),t=r(),n=(0,o.useRef)(t);return(0,o.useLayoutEffect)(()=>{n.current=t}),(0,o.useLayoutEffect)(()=>{let t=e.current,r=l(t,s,a.getState().lang,e=>a.getState().setLang(e));return r.addEventListener(`click`,e=>{let t=e.target.closest(`a`),r=t==null?void 0:t.getAttribute(`href`);!r||e.ctrlKey||e.metaKey||e.shiftKey||(e.preventDefault(),r===`/login`&&i().catch(()=>{}),n.current(r),scrollTo(0,0))}),()=>{r.landingOff(),r.remove()}},[]),(0,u.jsxs)(u.Fragment,{children:[(0,u.jsx)(`style`,{children:c}),(0,u.jsx)(`div`,{ref:e})]})}export{d as default};
