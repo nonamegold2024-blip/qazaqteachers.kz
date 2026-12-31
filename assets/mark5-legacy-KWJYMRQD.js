@@ -1,0 +1,1 @@
+System.register([],function(t,n){var e;return t({n:function(t){let n=t;return e.map(([e,r])=>{const u=Math.ceil(r*t/100),i=[e,u,n];return n=u-1,i})},t:function(t,n){var r;return(null===(r=e.find(([,e])=>100*t>=e*n))||void 0===r?void 0:r[0])??2}}),{setters:[],execute:function(){e=[[5,85],[4,65],[3,40],[2,0]]}}});

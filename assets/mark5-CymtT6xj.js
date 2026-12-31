@@ -1,0 +1,1 @@
+var e=[[5,85],[4,65],[3,40],[2,0]];function t(t,n){var r;return((r=e.find(([,e])=>t*100>=e*n))==null?void 0:r[0])??2}function n(t){let n=t;return e.map(([e,r])=>{let i=Math.ceil(r*t/100),a=[e,i,n];return n=i-1,a})}export{n,t};
