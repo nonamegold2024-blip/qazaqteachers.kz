@@ -238,7 +238,9 @@ li.cur .t b{color:var(--on)}
     if (!data) {
       var msg = state === "bad" ? ["bad", "badHint"] : state === "net" ? ["net", "netHint"] : null;
       app.appendChild(el("header", "", [el("div"), lg]));
-      app.appendChild(el("div", "big", msg ? [el("b", "", t(msg[0])), el("span", "", t(msg[1]))] : t("loading")));
+      var kiik = msg ? null : document.createElement("img"); // the one waiting sign of the platform
+      if (kiik) { kiik.src = "/brand/kiik-think-v2.webp"; kiik.alt = ""; kiik.width = kiik.height = 150; kiik.style.cssText = "display:block;margin:0 auto 14px"; }
+      app.appendChild(el("div", "big", msg ? [el("b", "", t(msg[0])), el("span", "", t(msg[1]))] : [kiik, el("span", "", t("loading"))]));
       return;
     }
     var wide = window.innerWidth >= 900, tm = new Date(at);
