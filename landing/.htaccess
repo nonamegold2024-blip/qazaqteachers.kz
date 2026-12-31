@@ -1,7 +1,7 @@
 # Models and light files of the landing page: every changed file gets a new name (-v2, -v3 …),
 # so browsers may keep them for a year; packed on the way (about a third smaller, nothing lost).
 <IfModule mod_headers.c>
-  <FilesMatch "\.(glb|hdr|woff2|mp3|webp)$">
+  <FilesMatch "\.(glb|hdr|woff2|mp3|mp4|webp)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 </IfModule>
